@@ -1,0 +1,81 @@
+image,caption
+sample_000.jpg,a orange circle on a plain background.
+sample_000.jpg,a simple picture of a orange circle.
+sample_001.jpg,a simple picture of a red circle and a small purple circle in the corner.
+sample_001.jpg,an image showing a large red circle and a small purple circle in the corner.
+sample_002.jpg,a purple square on a plain background and a small yellow triangle in the corner.
+sample_002.jpg,an image showing a large purple square and a small yellow triangle in the corner.
+sample_003.jpg,an image showing a large yellow circle.
+sample_003.jpg,a yellow circle on a plain background.
+sample_004.jpg,a simple picture of a red triangle.
+sample_004.jpg,an image showing a large red triangle.
+sample_005.jpg,an image showing a large red triangle and a small blue circle in the corner.
+sample_005.jpg,a simple picture of a red triangle and a small blue circle in the corner.
+sample_006.jpg,a simple picture of a green circle.
+sample_006.jpg,a green circle on a plain background.
+sample_007.jpg,a simple picture of a orange triangle.
+sample_007.jpg,a orange triangle on a plain background.
+sample_008.jpg,a blue circle on a plain background.
+sample_008.jpg,an image showing a large blue circle.
+sample_009.jpg,a yellow triangle on a plain background.
+sample_009.jpg,a simple picture of a yellow triangle.
+sample_010.jpg,a purple triangle on a plain background.
+sample_010.jpg,an image showing a large purple triangle.
+sample_011.jpg,a simple picture of a red circle and a small purple square in the corner.
+sample_011.jpg,an image showing a large red circle and a small purple square in the corner.
+sample_012.jpg,a simple picture of a red triangle.
+sample_012.jpg,an image showing a large red triangle.
+sample_013.jpg,a simple picture of a yellow square and a small green triangle in the corner.
+sample_013.jpg,a yellow square on a plain background and a small green triangle in the corner.
+sample_014.jpg,a purple triangle on a plain background.
+sample_014.jpg,a simple picture of a purple triangle.
+sample_015.jpg,a red square on a plain background and a small blue square in the corner.
+sample_015.jpg,a simple picture of a red square and a small blue square in the corner.
+sample_016.jpg,a simple picture of a purple circle.
+sample_016.jpg,a purple circle on a plain background.
+sample_017.jpg,an image showing a large purple triangle and a small orange triangle in the corner.
+sample_017.jpg,a simple picture of a purple triangle and a small orange triangle in the corner.
+sample_018.jpg,a yellow triangle on a plain background.
+sample_018.jpg,a simple picture of a yellow triangle.
+sample_019.jpg,a red circle on a plain background.
+sample_019.jpg,an image showing a large red circle.
+sample_020.jpg,an image showing a large blue triangle and a small purple triangle in the corner.
+sample_020.jpg,a simple picture of a blue triangle and a small purple triangle in the corner.
+sample_021.jpg,an image showing a large red circle.
+sample_021.jpg,a red circle on a plain background.
+sample_022.jpg,a simple picture of a yellow circle.
+sample_022.jpg,an image showing a large yellow circle.
+sample_023.jpg,a blue square on a plain background and a small yellow circle in the corner.
+sample_023.jpg,a simple picture of a blue square and a small yellow circle in the corner.
+sample_024.jpg,an image showing a large blue circle.
+sample_024.jpg,a blue circle on a plain background.
+sample_025.jpg,a simple picture of a red square and a small green square in the corner.
+sample_025.jpg,an image showing a large red square and a small green square in the corner.
+sample_026.jpg,a simple picture of a green circle and a small orange circle in the corner.
+sample_026.jpg,an image showing a large green circle and a small orange circle in the corner.
+sample_027.jpg,a purple circle on a plain background and a small blue triangle in the corner.
+sample_027.jpg,a simple picture of a purple circle and a small blue triangle in the corner.
+sample_028.jpg,an image showing a large orange square.
+sample_028.jpg,a orange square on a plain background.
+sample_029.jpg,a green circle on a plain background and a small green square in the corner.
+sample_029.jpg,an image showing a large green circle and a small green square in the corner.
+sample_030.jpg,an image showing a large purple circle.
+sample_030.jpg,a purple circle on a plain background.
+sample_031.jpg,a green square on a plain background and a small purple square in the corner.
+sample_031.jpg,an image showing a large green square and a small purple square in the corner.
+sample_032.jpg,a green circle on a plain background and a small green square in the corner.
+sample_032.jpg,an image showing a large green circle and a small green square in the corner.
+sample_033.jpg,a simple picture of a red square and a small red circle in the corner.
+sample_033.jpg,an image showing a large red square and a small red circle in the corner.
+sample_034.jpg,a yellow triangle on a plain background.
+sample_034.jpg,a simple picture of a yellow triangle.
+sample_035.jpg,an image showing a large purple square.
+sample_035.jpg,a simple picture of a purple square.
+sample_036.jpg,a blue square on a plain background and a small purple square in the corner.
+sample_036.jpg,a simple picture of a blue square and a small purple square in the corner.
+sample_037.jpg,an image showing a large blue circle and a small blue triangle in the corner.
+sample_037.jpg,a blue circle on a plain background and a small blue triangle in the corner.
+sample_038.jpg,an image showing a large blue circle and a small blue circle in the corner.
+sample_038.jpg,a simple picture of a blue circle and a small blue circle in the corner.
+sample_039.jpg,a simple picture of a green circle.
+sample_039.jpg,an image showing a large green circle.
